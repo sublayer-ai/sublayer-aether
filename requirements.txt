@@ -1,0 +1,14 @@
+openai>=1.40.0
+# Qwen3.5 SFT: prefer Unsloth's pin of transformers v5+
+transformers>=4.51.0
+datasets>=3.0.0
+accelerate>=1.0.0
+peft>=0.14.0
+trl>=0.15.0
+torch
+tqdm>=4.66.0
+# Training (CUDA): install Unsloth per https://docs.unsloth.ai
+#   pip install unsloth
+# AMD RX 9060 XT: use llama-server for inference (scripts/verify_aether.py);
+# Unsloth training expects a CUDA GPU.
+pillow>=10.0.0
